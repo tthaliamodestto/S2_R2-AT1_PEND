@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tarefa 3</title>
+
+<style>
+    body { 
+           font-family: Arial, sans-serif; 
+           max-width: 400px;
+           margin: 50px auto; 
+        }
+    input, button { 
+        padding: 10px; 
+        font-size: 16px;
+     }
+    ul {
+         margin-top: 20px;
+         font-size: 18px;
+         }
+  </style>
+
+</head>
+
+
+<body>
+  <input type="text" id="itemInput" placeholder="Digite um item">
+
+  <button id="btnAdicionar">Adicionar</button>
+  
+  <ul id="listaItens"></ul>
+
+  
+  
+  <script>
+    const input = document.getElementById('itemInput');
+
+    const btnAdicionar = document.getElementById('btnAdicionar');
+
+    const lista = document.getElementById('listaItens');
+
+  
+  
+    btnAdicionar.addEventListener('click', () => {
+
+      const valor = input.value.trim();
+  
+      if (valor !== "") {
+
+        const li = document.createElement('li');
+
+        li.textContent = valor;
+
+        lista.appendChild(li);
+        
+        input.value = "";
+      }
+    });
+  
+  </script>
+</body>
+</html>
