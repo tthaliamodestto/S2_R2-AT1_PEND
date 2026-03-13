@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarefa 1</title>
+
+  <style>
+    body { 
+        font-family: Arial, sans-serif; 
+        text-align: center;
+        margin-top: 50px;
+     }
+    input, button { 
+        padding: 10px;
+        font-size: 16px;
+        margin: 5px; 
+    }
+
+
+  </style>
+
+
+</head>
+
+
+<body>
+  <input type="text" id="nomeInput" placeholder="Digite seu nome">
+  <button id="btnEnviar">Enviar</button>
+  <h2 id="mensagem"></h2>
+
+  <script>
+    const input = document.getElementById('nomeInput');
+    const btnEnviar = document.getElementById('btnEnviar');
+    const mensagem = document.getElementById('mensagem');
+
+    btnEnviar.addEventListener('click', () => {
+      const nome = input.value.trim();
+      if (nome !== "") {
+        mensagem.textContent = `Olá, ${nome}!`;
+      }
+    });
+
+  </script>
+  
+</body>
+</html>
