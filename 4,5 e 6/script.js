@@ -51,3 +51,22 @@ function adicionarBotaoRemover(elementoLi) {
 
     elementoLi.appendChild(btnRemover);
 }
+
+// * Tarefa 6: Marcar como Concluída
+function adicionarCheckbox(elementoLi, spanTexto, container) {
+    const checkbox = document.createElement('input');
+    checkbox.type = "checkbox";
+    checkbox.className = "form-check-input m-0";
+
+    checkbox.addEventListener('change', () => {
+        if (checkbox.checked) {
+            spanTexto.style.textDecoration = "line-through";
+            spanTexto.classList.add("text-muted");
+        } else {
+            spanTexto.style.textDecoration = "none";
+            spanTexto.classList.remove("text-muted");
+        }
+    });
+
+    container.appendChild(checkbox);
+}
