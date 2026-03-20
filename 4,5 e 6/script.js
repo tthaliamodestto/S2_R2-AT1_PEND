@@ -1,3 +1,4 @@
+
 // * Tarefa 4: Adicionar e Validar
 const inputTarefa = document.getElementById('inputTarefa');
 const btnAdicionar = document.getElementById('btnAdicionar');
@@ -37,3 +38,16 @@ btnAdicionar.addEventListener('click', () => {
     mensagem.textContent = "Tarefa adicionada com sucesso";
     mensagem.className = "fw-bold text-success mt-3";
 });
+
+// *Tarefa 5: Botão de Remover
+function adicionarBotaoRemover(elementoLi) {
+    const btnRemover = document.createElement('button');
+    btnRemover.textContent = "Remover";
+    btnRemover.className = "btn btn-danger btn-sm";
+
+    btnRemover.addEventListener('click', () => {
+        elementoLi.remove();
+    });
+
+    elementoLi.appendChild(btnRemover);
+}
